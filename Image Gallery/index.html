@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>My Image Gallery</h1>
+
+  <div class="filter-buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+  </div>
+
+  <div class="gallery">
+    <div class="image-box" data-category="nature"><img src="https://picsum.photos/id/1015/400/300" alt=""></div>
+    <div class="image-box" data-category="nature"><img src="https://picsum.photos/id/1016/400/300" alt=""></div>
+    <div class="image-box" data-category="city"><img src="https://picsum.photos/id/1018/400/300" alt=""></div>
+    <div class="image-box" data-category="city"><img src="https://picsum.photos/id/1019/400/300" alt=""></div>
+    <div class="image-box" data-category="nature"><img src="https://picsum.photos/id/1020/400/300" alt=""></div>
+    <div class="image-box" data-category="city"><img src="https://picsum.photos/id/1021/400/300" alt=""></div>
+  </div>
+
+  <!-- Lightbox popup -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" alt="">
+    <div class="nav-buttons">
+      <button id="prev">❮</button>
+      <button id="next">❯</button>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
